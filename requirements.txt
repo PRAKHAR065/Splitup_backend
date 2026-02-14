@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+alembic
+pydantic[email]
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+requests
+openai
+pytest
+httpx
